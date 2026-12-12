@@ -13,9 +13,16 @@
 
 **[Snap-to-Twin](https://github.com/hadijannat/Snap-to-Twin)** &nbsp; `Python` `Rust`<br>A vision model extracts [motor data](https://github.com/hadijannat/Snap-to-Twin/blob/main/twin_config.example.json) from a nameplate photo. [Rust](https://github.com/hadijannat/Snap-to-Twin/blob/main/src/lib.rs#L84-L99) simulates shaft speed in WebAssembly.
 
-**[Edge AI Agent](https://github.com/hadijannat/aea-noa-release)** &nbsp; `Python` `OPC UA`<br>In a [pump simulation](https://github.com/hadijannat/aea-noa-release/blob/main/demo/scenarios/bounds_rejection.py), an agent requests 100 bar. The [validator](https://github.com/hadijannat/aea-noa-release/blob/main/src/aea/decide/gating/deterministic_validators.py) enforces a [12 bar limit](https://github.com/hadijannat/aea-noa-release/blob/main/src/aea/config/defaults/aas-data/pump_001.json).
-
 **[AAS AI Editor](https://github.com/hadijannat/aas-ai-editor)** &nbsp; `TypeScript` `MCP`<br>Review an agent’s edits to an Asset Administration Shell (AAS). [See the approval tests](https://github.com/hadijannat/aas-ai-editor/blob/main/packages/web-ui/e2e/specs/approval-workflow.spec.ts).
+
+**[Edge AI Agent](https://github.com/hadijannat/aea-noa-release)** &nbsp; `Python` `OPC UA`<br>In a [pump simulation](https://github.com/hadijannat/aea-noa-release/blob/main/demo/scenarios/bounds_rejection.py), the [validator](https://github.com/hadijannat/aea-noa-release/blob/main/src/aea/decide/gating/deterministic_validators.py) rejects a 100 bar request. The [limit is 12 bar](https://github.com/hadijannat/aea-noa-release/blob/main/src/aea/config/defaults/aas-data/pump_001.json) and the setpoint stays at 5 bar.
+
+<p>
+<a href="https://github.com/hadijannat/aea-noa-release/tree/main/demo#quickstart"><picture>
+  <source media="(max-width: 960px)" srcset="./assets/pump-guard-compact.svg">
+  <img width="100%" src="./assets/pump-guard.svg" alt="Run the Edge AI pump demo. A 100 bar request exceeds the 12 bar limit, so the setpoint stays at 5 bar.">
+</picture></a>
+</p>
 
 ## Automation & traceability
 
